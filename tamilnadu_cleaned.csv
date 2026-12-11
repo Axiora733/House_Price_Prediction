@@ -1,0 +1,101 @@
+City,Locality,Property_Type,BHK,Area_sqft,Price_Lakhs,Source
+Chennai,"Periyar Nagar, Washermanpet",Independent House,2,890,49.0,Housing.com
+Chennai,Nathamedu,Independent House,2,985,58.0,Housing.com
+Chennai,"Thangam Avenue, Kovur",Independent House,3,1440,106.0,Housing.com
+Chennai,Kovur,Independent House,3,1546,109.0,Housing.com
+Chennai,"Akash Nagar, Tharapakkam",Independent House,3,1385,130.0,Housing.com
+Chennai,"Cheran Nagar, Perumbakkam",Apartment,2,999,88.0,Housing.com
+Chennai,"Balaji Nagar, Madambakkam",Apartment,2,933,55.0,Housing.com
+Chennai,"New Market, Tambaram",Apartment,3,1141,53.0,Housing.com
+Chennai,"Ramanathan Nagar, Pozhichalur",Apartment,2,798,56.0,Housing.com
+Chennai,"Kamarajapuram, Sembakkam",Apartment,2,616,38.0,Housing.com
+Coimbatore,Idikarai,Independent House,2,1650,74.0,Housing.com
+Coimbatore,Karamadai,Independent House,2,1000,48.0,Housing.com
+Coimbatore,"Hudco Colony, Tatabad",Apartment,3,1430,90.0,Housing.com
+Coimbatore,Villankurichi,Apartment,2,957,65.0,Housing.com
+Chennai,"Sapthagiri Colony, Jafferkhanpet",Apartment,2,1122,125.0,Housing.com
+Chennai,"New Market, Tambaram",Independent House,2,900,57.16,Housing.com
+Coimbatore,Saravanampatty,Independent House,2,1050,50.0,Housing.com
+Coimbatore,Villankurichi,Apartment,2,989,67.0,Housing.com
+Villupuram,East Pondy Road,Independent House,1,1200,40.0,Magicbricks
+Villupuram,Jaganathan Police Colony,Independent House,2,1960,89.0,Magicbricks
+Villupuram,Sendamangalam,Apartment,2,959,26.0,BuySellProperty
+Villupuram,Tiruppayar,Independent House,2,1153,21.0,BuySellProperty
+Villupuram,Murukkambadi,Independent House,2,1767,23.0,BuySellProperty
+Villupuram,Viranamur,Independent House,2,1112,15.0,BuySellProperty
+Villupuram,Mundiyampakkam,Independent House,3,1200,85.0,Housing.comstreamlit
+Villupuram,Vazhu Thareddy,Apartment,2,1080,50.0,Housing.com
+Villupuram,Nallapalayam,Independent House,2,2693,69.0,BuySellProperty
+Villupuram,Thanthai Periyar Nagar,Independent House,2,1100,45.0,OLX
+Cuddalore,Cuddalore Town,Independent House,1,700,55.0,Housing.com
+Cuddalore,Idaichittur,Independent House,4,1473,39.0,BuySellProperty
+Cuddalore,Neyveli T.S,Independent House,3,2600,95.0,Housing.com
+Cuddalore,Chidambaram,Independent House,2,950,38.0,Housing.com
+Cuddalore,Koothapakkam,Independent House,4,1500,65.0,Housing.com
+Villupuram,Thiruvamattur,Independent House,1,900,90.0,Housing.com
+Villupuram,Panchamadevi,Independent House,1,400,45.0,Housing.com
+Villupuram,"Aminjikarai, Marakkanam",Independent House,1,425,34.5,Housing.com
+Villupuram,Olakkur,Independent House,3,1029,12.0,BuySellProperty
+Villupuram,Auroville,Independent House,3,1495,16.0,BuySellProperty
+Villupuram,Rampakkam,Independent House,4,1494,20.0,BuySellProperty
+Villupuram,Melacheri,Independent House,4,1225,20.0,BuySellProperty
+Villupuram,Brahmadesam,Independent House,4,2392,61.0,BuySellProperty
+Villupuram,Olakkur,Independent House,4,1699,22.0,BuySellProperty
+Villupuram,Konai,Independent House,4,1740,19.0,BuySellProperty
+Villupuram,Kariyalur,Independent House,2,989,26.0,Housing.com
+Villupuram,Panampattu,Independent House,5,1560,112.0,Housing.com
+Villupuram,Tindivanam,Independent House,2,1200,16.8,Housing.com
+Villupuram,V Marudur,Independent House,2,1200,57.0,Housing.com
+Villupuram,Melmalaiyanur,Independent House,2,1200,60.0,Housing.com
+Cuddalore,Cuddalore Town,Independent House,2,1000,45.0,Housing.com
+Cuddalore,Bhuvanagiri,Independent House,3,2574,47.0,Housing.com
+Cuddalore,Pudupalayam,Independent House,5,1700,52.0,Housing.com
+Cuddalore,Cuddalore Town,Independent House,5,1700,52.0,Housing.com
+Cuddalore,Chidambaram,Independent House,3,2200,250.0,Housing.com
+Salem,Gorimedu,Independent House,5,5000,200.0,Housing.com
+Salem,Tharamangalam,Independent House,2,1400,65.0,Housing.com
+Salem,Azad Nagar Suramangalam,Independent House,2,1200,100.0,Housing.com
+Salem,Magudanchavadi,Independent House,2,850,29.0,Housing.com
+Salem,Indra Nagar Karuppur,Independent House,2,2600,85.0,Housing.com
+Salem,Kondappanaickenpatti,Independent House,2,1250,75.0,Housing.com
+Salem,BTR Nagar Ayothiapattinam,Independent House,4,1800,77.0,Housing.com
+Salem,Vidhya Nagar Ammapet,Independent House,2,1397,101.0,Housing.com
+Salem,Alagapuram Pudur,Independent House,3,2350,150.0,Housing.com
+Salem,Azad Nagar Suramangalam,Independent House,2,1128,85.0,Housing.com
+Salem,First Agraharam,Independent House,2,900,60.0,Housing.com
+Salem,Sandiyur Attayampatti,Independent House,2,1100,55.0,Housing.com
+Salem,Kolathur,Independent House,3,1000,32.0,Housing.com
+Salem,Akkammapettai Ammapet,Independent House,2,1250,95.0,Housing.com
+Salem,Puthumariamman Kovil Ponnammapet,Independent House,3,900,55.0,Housing.com
+Salem,Selathampatty Sithanur,Independent House,3,1400,79.0,Housing.com
+Salem,New Fairlands Alagapuram Pudur,Independent House,1,1050,87.0,Housing.com
+Salem,Chellapillaikuttai,Independent House,3,2050,130.0,Housing.com
+Salem,Sandaipet Kondalampatti,Independent House,2,1800,221.0,Housing.com
+Salem,Suramangalam,Independent House,4,2680,275.0,Housing.com
+Madurai,Harveypatti,Independent House,2,1000,72.0,Housing.com
+Madurai,Umachikulam,Independent House,3,1550,85.0,Housing.com
+Madurai,Podumbu,Independent House,2,780,47.0,Housing.com
+Madurai,Vagaikulam,Independent House,2,620,34.0,Housing.com
+Madurai,Adalai,Independent House,1,510,31.0,Housing.com
+Madurai,Nagamalaipudukottai,Independent House,2,1500,95.0,Housing.com
+Madurai,Kadachanendhal,Independent House,2,1100,77.0,Housing.com
+Madurai,Podumbu,Independent House,2,1082,65.0,Housing.com
+Madurai,Podumbu,Independent House,2,800,41.0,Housing.com
+Madurai,Kannikudi,Independent House,3,2100,150.0,Housing.com
+Madurai,Bama Nagar,Independent House,2,1100,86.0,Housing.com
+Coimbatore,Mathampalayam,Independent House,1,606,36.0,Housing.com
+Coimbatore,Pappampatti,Independent House,1,1000,25.0,Housing.com
+Coimbatore,Selvapuram,Independent House,1,545,28.0,Housing.com
+Coimbatore,Eachanari,Independent House,1,545,28.0,Housing.com
+Coimbatore,Kovilpalayam Pollachi,Independent House,1,450,18.0,Housing.com
+Coimbatore,Perur,Independent House,1,600,29.0,Housing.com
+Coimbatore,Karamadai,Independent House,1,450,15.2,Housing.com
+Coimbatore,Sulur,Independent House,1,550,23.8,Housing.com
+Coimbatore,Karamadai,Independent House,1,665,30.0,Housing.com
+Coimbatore,Annur,Independent House,1,450,17.7,Housing.com
+Chennai,Velanganni Nagar Sunguvarchatram,Independent House,2,700,31.5,Housing.com
+Chennai,Velanganni Nagar Sunguvarchatram,Independent House,1,600,29.0,Housing.com
+Chennai,Pattur Mangadu,Independent House,3,1600,115.0,Housing.com
+Chennai,Sirukadal,Independent House,2,695,35.0,Housing.com
+Chennai,Akash Nagar Tharapakkam,Independent House,3,1600,130.0,Housing.com
+Villupuram,Salamedu,Independent House,2,1000,45.0,Housing.com
